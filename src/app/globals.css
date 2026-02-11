@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", system-ui, sans-serif;
+    --font-source-sans: "Source Sans 3", "Inter", sans-serif;
+    --aideo-primary: #1e5f8a;
+    --aideo-secondary: #2d7a5e;
+    --aideo-muted: #6b7280;
+    --aideo-background: #f8fafc;
+    --aideo-card: #ffffff;
+    --aideo-border: #e2e8f0;
+  }
+  body {
+    @apply bg-aideo-background font-body text-gray-900 antialiased;
+  }
+}
